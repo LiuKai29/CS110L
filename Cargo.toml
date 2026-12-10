@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "week1/part-1-hello-world",
+    "week1/part-2-warmup",
+    "week1/part-3-hangman",
+    "week2/rwc",
+    "week2/rdiff",
+    "week3/linked_list",
+    "week3/inspect-fds",
+    "week5/farm",
+    "week6/parallel_map",
+    "proj-1/deet",
+    "proj-2/balancebeam",
+]
