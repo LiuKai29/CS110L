@@ -10,6 +10,7 @@ fn main() {
 }
 ```
 
+Answer:不能编译，在存在活跃不可变借用时，直接修改（重新赋值）了原变量 s
 
 
 Example 2:
@@ -19,7 +20,7 @@ fn drip_drop() -> &String {
     return &s;
 }
 ```
-
+ Answer:不能。因为 s 在函数结束后就被销毁，不能返回这个 s 的引用
 
 
 Example 3:
@@ -32,3 +33,4 @@ fn main() {
     println!("{}", s2);
 }
 ```
+Answer: 不能,Rust 禁止通过下标索引将非 Copy 类型移出容器
