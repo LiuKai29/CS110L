@@ -21,6 +21,13 @@ fn main() {
         Some(process) => {
             process.print();
             println!("Found pid: {:?}", process.pid);
+            let child_processes =
+                ps_utils::get_child_processes(process.pid).expect("Failed to get child processes");
+            
+            for child in child_processes {
+                child.print();
+                println!("Found pid: {:?}", child.pid);
+            }
         }
         None => {
             println!(
